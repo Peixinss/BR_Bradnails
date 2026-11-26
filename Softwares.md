@@ -1,6 +1,6 @@
 ##### A maioria dos jogos estão compactados, então recomendo instalar algum descompactador(WINRAR) para poder descompactar os arquivos
 # Jogos -
-
+- [BlueStacks](https://drive.google.com/file/d/1K2uqABkZqMUKyIXE7n4z1kVVq7g8EipM/view?usp=drivesdk)
 - [Minecraft Horizon Rust Java](https://drive.google.com/file/d/1PUO3rzKKT4_xuyECg9eg4O7eplxFJp_-/view?usp=drivesdk)
 - [Um mod legal aí para o Minecraft](https://drive.google.com/file/d/1yTj5y5FJR2FOQHLNHHFx-drbV6LfQWjX/view?usp=drivesdk)
 - [Touhou 6: The Embodiment of Scarlet Devil](https://drive.google.com/file/d/1iOf6Y7c8SWCRJqpT0dEf_w3nPiqN1QJ6/view?usp=drivesdk)
