@@ -1,5 +1,6 @@
 ##### A maioria dos jogos estão compactados, então recomendo instalar algum descompactador(WINRAR) para poder descompactar os arquivos
 # Jogos -
+-[Straftat](https://drive.google.com/file/d/1SxEju5xx3w8RT6Sm6gF_n1pKU33TMXa0/view?usp=drivesdk)
 - [BlueStacks](https://drive.google.com/file/d/1K2uqABkZqMUKyIXE7n4z1kVVq7g8EipM/view?usp=drivesdk)
 - [Minecraft Horizon Rust Java](https://drive.google.com/file/d/1PUO3rzKKT4_xuyECg9eg4O7eplxFJp_-/view?usp=drivesdk)
 - [Um mod legal aí para o Minecraft](https://drive.google.com/file/d/1yTj5y5FJR2FOQHLNHHFx-drbV6LfQWjX/view?usp=drivesdk)
